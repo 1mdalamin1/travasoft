@@ -1,0 +1,51 @@
+<?php
+/**
+ * Title: My Hero
+ * Slug: /my-hero
+ * Categories: Section
+ */
+?>
+<!-- wp:group {"metadata":{"name":"Hero Section"},"align":"full","style":{"dimensions":{"minHeight":""},"spacing":{"padding":{"top":"24px","bottom":"24px","left":"var:preset|spacing|30","right":"var:preset|spacing|30"}},"color":{"background":"#f8f9fa"}},"layout":{"type":"constrained","contentSize":"1400px"}} -->
+<div class="wp-block-group alignfull has-background" style="background-color:#f8f9fa;padding-top:24px;padding-right:var(--wp--preset--spacing--30);padding-bottom:24px;padding-left:var(--wp--preset--spacing--30)"><!-- wp:group {"className":"tsoft-hero-m","style":{"background":{"backgroundImage":{"url":"<?php echo esc_url( get_stylesheet_directory_uri() ); ?>/assets/images/hero.webp","id":299,"source":"file","title":"hero"},"backgroundSize":"cover"},"border":{"radius":{"topLeft":"10px","topRight":"10px","bottomLeft":"10px","bottomRight":"10px"}}},"layout":{"type":"flex","orientation":"vertical","flexWrap":"nowrap","justifyContent":"center"}} -->
+<div class="wp-block-group tsoft-hero-m" style="border-top-left-radius:10px;border-top-right-radius:10px;border-bottom-left-radius:10px;border-bottom-right-radius:10px"><!-- wp:group {"layout":{"type":"constrained","contentSize":"905px"}} -->
+<div class="wp-block-group"><!-- wp:heading {"textAlign":"center","level":1,"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"textColor":"base","fontSize":"xx-large"} -->
+<h1 class="wp-block-heading has-text-align-center has-base-color has-text-color has-link-color has-xx-large-font-size"><?php /* Translators: 1. is the start of a 'mark' HTML element, 2. is the end of a 'mark' HTML element, 3. is the start of a 'mark' HTML element, 4. is the end of a 'mark' HTML element */ 
+echo sprintf( esc_html__( '%1$sEmergency%2$s Plumbing Services Across %3$sLondon%4$s', '' ), '<mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-accent-4-color">', '</mark>', '<mark style="background-color:rgba(0, 0, 0, 0)" class="has-inline-color has-accent-4-color">', '</mark>' ); ?></h1>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"border":{"radius":{"topLeft":"8px","topRight":"8px","bottomLeft":"8px","bottomRight":"8px"}},"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"},"padding":{"top":"0","bottom":"0"}}},"backgroundColor":"base","layout":{"type":"default"}} -->
+<div class="wp-block-group has-base-background-color has-background" style="border-top-left-radius:8px;border-top-right-radius:8px;border-bottom-left-radius:8px;border-bottom-right-radius:8px;margin-top:var(--wp--preset--spacing--40);margin-bottom:var(--wp--preset--spacing--40);padding-top:0;padding-bottom:0"><!-- wp:group {"className":"hero-icon-box","style":{"spacing":{"padding":{"top":"0","bottom":"0"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group hero-icon-box" style="margin-top:0;margin-bottom:0;padding-top:0;padding-bottom:0"><!-- wp:tanvir-blocks/my-icon-img {"iconName":"wordpress-backup","iconColor":"accent-2","iconColorValue":"#020b22","hasNoIconFill":true,"width":"29px","switch_text":true,"alignment_v":"center","alignment_h":"center","switch_hide_title":true,"style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"border":{"top":{"color":"var:preset|color|base","width":"7px"},"right":{"color":"var:preset|color|base","width":"8px"},"bottom":[],"left":[]}}} -->
+<div class="wp-block-tanvir-blocks-my-icon-img" style="margin-bottom:0;margin-top:0"><div class="icon-text-wrapper" style="display:flex;flex-direction:row;justify-content:center;align-items:center"><div class="icon-container has-icon-color has-no-icon-fill-color has-accent-2-color" style="color:#020b22;fill:#020b22;width:29px;border-top-color:var(--wp--preset--color--base);border-top-width:7px;border-right-color:var(--wp--preset--color--base);border-right-width:8px;transform:rotate(0deg) scaleX(1) scaleY(1)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 12h1.75l-2.5 3-2.5-3H4a8 8 0 113.134 6.35l.907-1.194A6.5 6.5 0 105.5 12zm9.53 1.97l-2.28-2.28V8.5a.75.75 0 00-1.5 0V12a.747.747 0 00.218.529l1.282-.84-1.28.842 2.5 2.5a.75.75 0 101.06-1.061z"></path></svg></div><div class="text-wrapper" style="text-align:left"><span class="tanvir-block-des" style="font-size:14px">24/7 Available</span></div></div></div>
+<!-- /wp:tanvir-blocks/my-icon-img -->
+
+<!-- wp:tanvir-blocks/my-icon-img {"iconName":"","iconColor":"accent-2","iconColorValue":"#020b22","hasNoIconFill":true,"width":"24px","switch_text":true,"alignment_v":"center","alignment_h":"center","switch_hide_title":true,"style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"border":{"top":{"color":"var:preset|color|base","width":"7px"},"right":{"color":"var:preset|color|base","width":"8px"},"bottom":[],"left":[]}}} -->
+<div class="wp-block-tanvir-blocks-my-icon-img" style="margin-bottom:0;margin-top:0"><div class="icon-text-wrapper" style="display:flex;flex-direction:row;justify-content:center;align-items:center"><div class="icon-container has-icon-color has-no-icon-fill-color has-accent-2-color" style="color:#020b22;fill:#020b22;width:24px;border-top-color:var(--wp--preset--color--base);border-top-width:7px;border-right-color:var(--wp--preset--color--base);border-right-width:8px;transform:rotate(0deg) scaleX(1) scaleY(1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 13C20 18 16.5 20.5 12.34 21.95C12.1222 22.0238 11.8855 22.0203 11.67 21.94C7.5 20.5 4 18 4 13V6.00002C4 5.73481 4.10536 5.48045 4.29289 5.29292C4.48043 5.10538 4.73478 5.00002 5 5.00002C7 5.00002 9.5 3.80002 11.24 2.28002C11.4519 2.09902 11.7214 1.99957 12 1.99957C12.2786 1.99957 12.5481 2.09902 12.76 2.28002C14.51 3.81002 17 5.00002 19 5.00002C19.2652 5.00002 19.5196 5.10538 19.7071 5.29292C19.8946 5.48045 20 5.73481 20 6.00002V13Z" stroke="#101828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 12L11 14L15 10" stroke="#101828" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div class="text-wrapper" style="text-align:left"><span class="tanvir-block-des" style="font-size:14px">Gas Safe Registered</span></div></div></div>
+<!-- /wp:tanvir-blocks/my-icon-img -->
+
+<!-- wp:tanvir-blocks/my-icon-img {"iconName":"wordpress-starEmpty","iconColor":"accent-2","iconColorValue":"#020b22","hasNoIconFill":true,"width":"28px","switch_text":true,"alignment_v":"center","alignment_h":"center","switch_hide_title":true,"alignment_text":"center","style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"border":{"top":{"color":"var:preset|color|base","width":"6px"},"right":{"color":"var:preset|color|base","width":"8px"},"bottom":{"width":"0px","style":"none"},"left":{"width":"0px","style":"none"}}}} -->
+<div class="wp-block-tanvir-blocks-my-icon-img" style="margin-bottom:0;margin-top:0"><div class="icon-text-wrapper" style="display:flex;flex-direction:row;justify-content:center;align-items:center"><div class="icon-container has-icon-color has-no-icon-fill-color has-accent-2-color" style="color:#020b22;fill:#020b22;width:28px;border-top-color:var(--wp--preset--color--base);border-top-width:6px;border-right-color:var(--wp--preset--color--base);border-right-width:8px;border-bottom-style:none;border-bottom-width:0px;border-left-style:none;border-left-width:0px;transform:rotate(0deg) scaleX(1) scaleY(1)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M9.706 8.646a.25.25 0 01-.188.137l-4.626.672a.25.25 0 00-.139.427l3.348 3.262a.25.25 0 01.072.222l-.79 4.607a.25.25 0 00.362.264l4.138-2.176a.25.25 0 01.233 0l4.137 2.175a.25.25 0 00.363-.263l-.79-4.607a.25.25 0 01.072-.222l3.347-3.262a.25.25 0 00-.139-.427l-4.626-.672a.25.25 0 01-.188-.137l-2.069-4.192a.25.25 0 00-.448 0L9.706 8.646zM12 7.39l-.948 1.921a1.75 1.75 0 01-1.317.957l-2.12.308 1.534 1.495c.412.402.6.982.503 1.55l-.362 2.11 1.896-.997a1.75 1.75 0 011.629 0l1.895.997-.362-2.11a1.75 1.75 0 01.504-1.55l1.533-1.495-2.12-.308a1.75 1.75 0 01-1.317-.957L12 7.39z" clip-rule="evenodd"></path></svg></div><div class="text-wrapper" style="text-align:center"><span class="tanvir-block-des" style="font-size:14px">25-Star Rated</span></div></div></div>
+<!-- /wp:tanvir-blocks/my-icon-img --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"align":"center","className":"tshoft-hero-befor-call","style":{"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"textColor":"base","fontSize":"large"} -->
+<p class="has-text-align-center tshoft-hero-befor-call has-base-color has-text-color has-link-color has-large-font-size"><?php esc_html_e('Fast Response • Fully Insured • No Call-Out Fee', '');?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"virza-none-d"} -->
+<figure class="wp-block-image size-full virza-none-d"><img src="<?php echo esc_url( get_stylesheet_directory_uri() ); ?>/assets/images/phone-hero-img.webp" alt="" class=""/></figure>
+<!-- /wp:image -->
+
+<!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--40)"><!-- wp:shortcode -->
+[callnow wapp="yes"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"virza-none-m","style":{"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}}} -->
+<figure class="wp-block-image size-full virza-none-m" style="margin-top:var(--wp--preset--spacing--40);margin-bottom:var(--wp--preset--spacing--40)"><img src="<?php echo esc_url( get_stylesheet_directory_uri() ); ?>/assets/images/hero-bach.webp" alt="" class=""/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->

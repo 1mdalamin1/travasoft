@@ -1,0 +1,171 @@
+/*
+ * Link styles
+ * https://github.com/WordPress/gutenberg/issues/42319
+ */
+
+
+header.wp-block-template-part ul.wp-block-navigation__container {
+    border-radius: 64px;
+    background: #F1F5F9;
+    padding: 16px 32px;
+}
+header.wp-block-template-part ul.wp-block-navigation__container li a {
+    font-size: 16px;
+    color: #101828;
+}
+/* On why choos us section style */
+.wp-block-tanvir-blocks-my-icon-img.tp-why-choose-icon-box {
+    border: 1px solid #E5E7EB;
+    border-radius: 16px;
+    background: #ffffff;
+    padding: 20px 24px;
+}
+.wp-block-tanvir-blocks-my-icon-img.tp-why-choose-icon-box .icon-container.has-icon-color {
+    padding: 0 !important;
+}
+.wp-block-tanvir-blocks-my-icon-img.tp-why-choose-icon-box .text-wrapper strong.tanvir-block-title {
+    font-size: 24px !important;
+    color: #101828;
+    line-height: 1.5em;
+    margin-bottom: 12px;
+    display: block;
+}
+.wp-block-tanvir-blocks-my-icon-img.tp-why-choose-icon-box .text-wrapper span.tanvir-block-des {
+    color: #4A5565;
+}
+/* Off why choos us section style */
+/* On Services section */
+/* services hero the end */
+.wp-block-tanvir-blocks-my-icon-img.tsoft-call-now {
+  background: #FEF2F2;
+  border-radius: 12px;
+}
+.wp-block-tanvir-blocks-my-icon-img.tsoft-call-now .icon-text-wrapper {
+  color: #ff0030;
+  padding: 12px 24px;
+} 
+
+/* service cart end */
+.wp-site-blocks .tsoft-cta {
+  padding: 49px 80px;
+}
+/* service CTA end */
+.tsoft-services-step-wrap {
+    position: relative;
+}
+.tsoft-services-step {
+    background: #0000008a;
+    display: inline-block;
+    padding: 6px 16px;
+    line-height: unset;
+    position: absolute;
+    right: 15px;
+    top: 15px;
+}
+.wp-block-tanvir-blocks-my-icon-img.tsoft-text-red span.tanvir-block-des {
+    color: #ff0030;
+}
+/* Off Services section */
+
+/* On Pagenation */
+.virza-read-more .wp-block-post-excerpt__more-text {
+    margin: 16px auto;
+}
+.virza-read-more .wp-block-post-excerpt__more-text .wp-block-post-excerpt__more-link {
+    font-size: 14px;
+}
+.virza-pagination .page-numbers, .virza-pagination .wp-block-query-pagination-next-arrow, .virza-pagination .wp-block-query-pagination-previous-arrow {
+    padding: 2px 14px;
+    background: #155dfc;
+    color: #ffffff;
+}
+.page-numbers.current {
+    background: #ff0030;
+    transition: 0.3s;
+}
+.virza-pagination .page-numbers:hover {
+    background: red;
+    transition: 0.3s;
+}
+.virza-pagination {
+    padding: 30px;
+}
+/* Off Pagenation */
+figure.wp-block-image.virza-img-100 img {
+    width: 100%;
+}
+/* On about faq toggole */
+.wp-block-group.virza-active {
+  background-color: #f1f5f9;
+}
+.virza-active .virza-toggle img {
+  transform: rotate(180deg);
+  transition: 0.4s;
+}
+.virza-toggle img {
+  transition: 0.4s;
+}
+/* .virza-toggle {
+  cursor: pointer;
+} */
+/* Off about faq toggole */
+/* On Service page service box */
+.wp-block-group.tsoft-service-box-content {
+    padding: 48px 48px 24px;
+}
+.tsoft-service-box-content h4 {
+    padding-top: 24px;
+}
+/* Off Service page service box */
+/* Mobile Layout */
+@media (max-width:767px) {
+  .wp-site-blocks .tsoft-cta {
+    padding: 49px 80px;
+  }
+  .wp-site-blocks .tsoft-cta {
+    padding: 40px 20px;
+  }
+
+  .wp-site-blocks .tsoft-cta .wp-block-group {
+    text-align: center;
+    padding: 0 !important;
+    margin: 0 auto;
+  }
+  .wp-site-blocks .tsoft-cta .wp-block-group h3 {
+    text-align: center;
+  }
+  .wp-site-blocks .tsoft-cta .wp-block-group {
+    justify-content: center;
+  }
+
+  .tsoft-white-cta-m .icon-text-wrapper {
+    flex-direction: column !important;
+  }
+  .tsoft-white-cta-m .icon-text-wrapper .icon-container {
+    border: 0;
+  }
+  .tsoft-white-cta-m .icon-text-wrapper .text-wrapper {
+    text-align: center !important;
+  }
+  .tsoft-white-cta-m .icon-text-wrapper .icon-container img {
+    transform: rotate(90deg);
+  }
+  .virza-flex-col-m {
+    flex-direction: column;
+    min-height: unset !important;
+    padding: 20px 0;
+  }
+  .wp-block-group.virza-white-m {
+    background: #ffffff !important;
+  }
+  .wp-block-group.virza-white-m p {
+    color: #1E2939 !important;
+  }
+  .wp-block-group.tsoft-service-box-content {
+    padding: 24px;
+  }
+  .tsoft-service-box-content h4 {
+    padding-top: 20px;
+  }
+ 
+}
